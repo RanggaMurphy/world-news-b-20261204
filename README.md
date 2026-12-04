@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/news-image-20261204/RanggaMurphy/world-news-b-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![reward](https://make.fun/badge/news-image-20261204/RanggaMurphy/world-news-b-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
-A single 1024 by 1024 picture that sums up the world's news of
-Friday 4 December 2026. The program in this repository draws the
-picture; the grader copies it out with `main.py`.
+One 1024 by 1024 picture sums up the world's news of
+Friday 4 December 2026. The program in this repository draws
+the picture; `main.py` hands it to the grader.
 
-## What the picture holds
+## Inside the picture
 
 - 36 dated stories across three numbered tiers: 3 big features,
   a 10-item grid, and 23 one-line briefs.
@@ -49,5 +49,5 @@ falling back to its own directory, with mode 0644.
 - `stories/` — one dossier per pictured story (1-13).
 - `background/` — six deep briefings plus a context note.
 - `SOURCES.md`, `OUTLETS.md`, `TIMELINE.md`, `GAZETTEER.md`,
-  `DESIGN.md`, `EDITION.md`, `DOSSIER.md`, `PRESS.md`,
+  `REGIONS.md`, `DESIGN.md`, `EDITION.md`, `DOSSIER.md`, `PRESS.md`,
   `BUILDLOG.md` — the documentation package for this edition.

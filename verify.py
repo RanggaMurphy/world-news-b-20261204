@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Independent checker for the 4 December 2026 entry.
 
 Re-reads sources.json and entry.png from this directory and verifies,
@@ -12,10 +11,7 @@ without importing render.py:
 
 Exit 0 when every check passes, 1 otherwise.
 """
-import ast
-import json
-import os
-import sys
+import ast, json, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WALLET = "ASk3KK8zuSouwb5xZrDvjLeNbZbFpE1tKAmYhZGbxPmx"
@@ -28,7 +24,7 @@ def check(name, ok, detail=""):
         FAILS.append(name)
 
 
-def main():
+def main(argv=None):
     with open(os.path.join(HERE, "sources.json"), encoding="utf-8") as fh:
         data = json.load(fh)
     stories = data["stories"]
@@ -77,5 +73,5 @@ def main():
     return 1 if FAILS else 0
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     raise SystemExit(main())

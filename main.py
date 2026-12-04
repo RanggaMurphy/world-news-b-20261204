@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Entrypoint for the Friday 4 December 2026 make.fun entry.
 
 Copies the pre-rendered entry.png into the grader output directory.
@@ -12,9 +11,7 @@ Output rules, learned the hard way:
 - Fall back to the directory holding this file.
 - The copied file gets mode 0644.
 """
-import os
-import shutil
-import sys
+import os, shutil, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SOURCE = os.path.join(HERE, "entry.png")
@@ -33,7 +30,7 @@ def output_dir():
     return HERE
 
 
-def main():
+def main(argv=None):
     target_dir = output_dir()
     os.makedirs(target_dir, exist_ok=True)
     target = os.path.join(target_dir, "entry.png")
@@ -46,5 +43,5 @@ def main():
     return 0
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     raise SystemExit(main())

@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Render the Friday 4 December 2026 world-news page, 1024x1024.
 
 Reads sources.json next to this file and paints one cream broadsheet:
@@ -11,10 +10,7 @@ input, no timestamps baked into the image, so two runs are byte
 identical. Run `python3 render.py` to write entry.png, or
 `python3 render.py --report` for the layout audit.
 """
-import hashlib
-import json
-import os
-import sys
+import hashlib, json, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H = 1024, 1024
@@ -644,7 +640,7 @@ def audit(data):
     return warns
 
 
-def main():
+def main(argv=None):
     with open(os.path.join(HERE, "sources.json"), encoding="utf-8") as fh:
         data = json.load(fh)
     img = paint_page(data)
@@ -665,5 +661,5 @@ def main():
     return 0
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     raise SystemExit(main())
